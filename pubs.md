@@ -28,6 +28,24 @@ css:
 </div>
 
 <div class="pubs-bento-grid">
+<article class="paper-row pub-bento-card" data-tags="AI">
+<div class="pub-bento-card__inner">
+<div class="pub-bento-card__aside">
+<div class="pub-bento-card__thumb"><img src="/assets/img/2026_NeurIPS_Resolution_Aware_Cluster.jpg" width="250" alt="" loading="lazy" decoding="async" /></div>
+<div class="pub-bento-card__tags"><span class="paper-tag" style="background-color: #f3eef8; border: 1px solid #e0d4e8;">AI</span></div>
+</div>
+<div class="pub-bento-card__text" markdown="span">**Resolution-Aware Structural Density Peak Clustering**<br><br>Jie Yang, **Tim Chen**, Yan Ma, Xinyan Liang, Avinash Kumar Singh, Liang Du, Cheng-You Lu, Chenglong Zhang, Bingbing Jiang, Weiping Ding, Wei Chen<br>*NeurIPS* 2026</div>
+</div>
+</article>
+<article class="paper-row pub-bento-card" data-tags="AI Medical">
+<div class="pub-bento-card__inner">
+<div class="pub-bento-card__aside">
+<div class="pub-bento-card__thumb"><img src="/assets/img/2026_NeurIPS_DisMix.jpg" width="250" alt="" loading="lazy" decoding="async" /></div>
+<div class="pub-bento-card__tags"><span class="paper-tag" style="background-color: #f3eef8; border: 1px solid #e0d4e8;">AI</span><span class="paper-tag" style="background-color: #e8f0f8; border: 1px solid #c8d8e8;">Medical</span></div>
+</div>
+<div class="pub-bento-card__text" markdown="span">**DisMix: Generating Order-Aware Mixup Augmentations for Robust Medical Image Classification**<br><br>Dileepa Pitawela, Gustavo Carneiro, **Tim Chen**<br>*GenAI for Health Workshop (NeurIPS)* 2026<br><a href="/assets/publications/2026_NeurIPS_DisMix.pdf" target="_blank">[paper]</a></div>
+</div>
+</article>
 <article class="paper-row pub-bento-card" data-tags="XR">
 <div class="pub-bento-card__inner">
 <div class="pub-bento-card__aside">
