@@ -34,7 +34,9 @@ round-avatar: true
 
 # If you want to have an image logo in the top-left corner instead of having the title of the website,
 # then specify the following parameter
-#title-img: "/assets/img/AU_Logo.png"
+title-img: "/assets/img/adelaide-university-black.png"
+title-img-dark: "/assets/img/adelaide-university-white.png"
+title-img-alt: Adelaide University
 
 
 # --- Footer social media links --- #
