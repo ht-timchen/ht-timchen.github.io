@@ -2,11 +2,11 @@
   <div class="site-header__inner">
     <div class="site-header__brand">
       {%- if site.title-img -%}
-        <a class="site-brand" href="{{ 'index' | relative_url }}">
+        <a class="site-brand" href="{{ '/' | relative_url }}">
           <img src="{{ site.title-img | relative_url }}" alt="{{ site.title | escape }}" width="160" height="48" decoding="async" loading="eager" />
         </a>
       {%- elsif site.title -%}
-        <a class="site-brand site-brand--text" href="{{ 'index' | relative_url }}">{{ site.title }}</a>
+        <a class="site-brand site-brand--text" href="{{ '/' | relative_url }}">{{ site.title }}</a>
       {%- endif -%}
     </div>
 
@@ -27,14 +27,7 @@
               </li>
             {%- else -%}
               {%- assign link_path = link[1] | relative_url -%}
-              {%- assign is_active = false -%}
-              {%- if page.url == link_path or page.url == link[1] or page.url == link[1] | append: "/" -%}
-                {%- assign is_active = true -%}
-              {%- endif -%}
-              {%- if link[1] == "index" and page.url == "/" -%}
-                {%- assign is_active = true -%}
-              {%- endif -%}
-              <li><a href="{{ link_path }}"{% if is_active %} class="is-active" aria-current="page"{% endif %}>{{ link[0] }}</a></li>
+              <li><a href="{{ link_path }}"{% if page.url == link[1] %} class="is-active" aria-current="page"{% endif %}>{{ link[0] }}</a></li>
             {%- endif -%}
           {%- endfor -%}
         </ul>

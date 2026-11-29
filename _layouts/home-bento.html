@@ -2,13 +2,9 @@
 layout: base
 ---
 
-{% include header.html type="page" %}
-
 <main class="site-main" role="main">
-  <div class="site-main__inner">
-    <div class="bento-page bento-page--home">
-      {{ content }}
-    </div>
+  <div class="site-main__inner academic-home">
+    {{ content }}
     {% include comments.html %}
   </div>
 </main>

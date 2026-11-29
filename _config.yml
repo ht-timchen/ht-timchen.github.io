@@ -6,7 +6,7 @@
 # --- Required options --- #
 
 # Name of website
-title: Tim @ Adelaide
+title: Tim Chen
 
 # Your name to show in the footer
 author: Tim Chen
@@ -14,10 +14,10 @@ author: Tim Chen
 # --- List of links in the navigation bar --- #
 
 navbar-links:
-  About Me: "index"
-  Teaching: "teaching"
-  Students: "students"
-  Publications: "pubs"
+  Home: "/"
+  Publications: "/pubs/"
+  Teaching: "/teaching/"
+  Students: "/students/"
   # Resources:
   #   - Beautiful Jekyll: "https://beautifuljekyll.com"
   #   - Learn markdown: "https://www.markdowntutorial.com/"
@@ -27,14 +27,14 @@ navbar-links:
 
 # Image to show in the navigation bar - works best with a square image
 # Remove this parameter if you don't want an image in the navbar
-avatar: "/assets/img/profile.jpg"
+avatar: "/assets/img/profile-cutout.webp"
 
 # By default, the image is cut into a circle. You can disable this behaviour by setting 'round-avatar: false'
 round-avatar: true
 
 # If you want to have an image logo in the top-left corner instead of having the title of the website,
 # then specify the following parameter
-title-img: "/assets/img/AU_Logo.png"
+#title-img: "/assets/img/AU_Logo.png"
 
 
 # --- Footer social media links --- #
@@ -101,16 +101,16 @@ feed_show_tags: true
 
 # Personalize the colours in your website. Colour values can be any valid CSS colour
 
-navbar-col: "#fafafe"
-navbar-text-col: "#1e1b4b"
-navbar-border-col: "#c7d2fe"
-page-col: "#fafafe"
-text-col: "#334155"
-link-col: "#6366f1"
-hover-col: "#8b5cf6"
-footer-col: "#1e1b4b"
-footer-text-col: "#f1f0ff"
-footer-link-col: "#a78bfa"
+navbar-col: "#ffffff"
+navbar-text-col: "#171717"
+navbar-border-col: "#dadada"
+page-col: "#ffffff"
+text-col: "#333333"
+link-col: "#262626"
+hover-col: "#555555"
+footer-col: "#f6f6f6"
+footer-text-col: "#333333"
+footer-link-col: "#262626"
 
 # Alternatively, the navbar, footer, and page background can be set to an image
 # instead of colour
@@ -120,7 +120,7 @@ footer-link-col: "#a78bfa"
 #page-img: "/assets/img/bgimage.png"
 
 # Suggest a colour for mobile browsers to use as the browser's theme. This is only supported by a few mobile browsers.
-mobile-theme-col: "#1e1b4b"
+mobile-theme-col: "#ffffff"
 
 # For any extra visual customization, you can include additional CSS files in every page on your site. List any custom CSS files here
 # (Use site_css not site-css: Liquid parses site.site-css as subtraction and breaks stylesheet loading.)

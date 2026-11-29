@@ -2,7 +2,6 @@
 permalink: /students/
 title: "Students"
 author_profile: true
-omit_page_hero: true
 skip_outer_bento: true
 ---
 

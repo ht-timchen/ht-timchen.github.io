@@ -3,45 +3,28 @@
   var panel = document.querySelector(".site-nav__panel");
   if (!toggle || !panel) return;
 
+  function setMenuOpen(open) {
+    document.body.classList.toggle("site-nav-open", open);
+    toggle.setAttribute("aria-expanded", String(open));
+    toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+  }
+
   toggle.addEventListener("click", function () {
-    var open = document.body.classList.toggle("site-nav-open");
-    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    setMenuOpen(toggle.getAttribute("aria-expanded") === "false");
+  });
+
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape" && toggle.getAttribute("aria-expanded") === "true") {
+      setMenuOpen(false);
+      toggle.focus();
+    }
   });
 
   panel.querySelectorAll("a").forEach(function (link) {
     link.addEventListener("click", function () {
-      document.body.classList.remove("site-nav-open");
-      toggle.setAttribute("aria-expanded", "false");
+      setMenuOpen(false);
     });
   });
-})();
-
-(function () {
-  var targets = document.querySelectorAll(
-    ".bento-card, .pub-bento-card, .post-preview"
-  );
-  if (!targets.length) return;
-
-  if (!("IntersectionObserver" in window)) {
-    targets.forEach(function (el) { el.classList.add("is-visible"); });
-    return;
-  }
-
-  var staggerDelay = 80;
-
-  var observer = new IntersectionObserver(
-    function (entries) {
-      var visibleEntries = entries.filter(function (e) { return e.isIntersecting; });
-      visibleEntries.forEach(function (entry, i) {
-        entry.target.style.animationDelay = (i * staggerDelay) + "ms";
-        entry.target.classList.add("is-visible");
-        observer.unobserve(entry.target);
-      });
-    },
-    { threshold: 0.08, rootMargin: "0px 0px -40px 0px" }
-  );
-
-  targets.forEach(function (el) { observer.observe(el); });
 })();
 
 (function () {
@@ -58,6 +41,7 @@
   }, { passive: true });
 
   btn.addEventListener("click", function () {
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
   });
 })();
