@@ -153,19 +153,20 @@
 
 .academic-activity ul {
   margin: 0.9rem 0 0;
-  padding: 0;
+  padding: 0 0 0 1.5rem;
   list-style: none;
 }
 
 .academic-activity li {
   display: grid;
   align-items: baseline;
-  gap: 0.15rem 1rem;
-  padding-block: 0.85rem;
+  gap: 0 1rem;
+  padding-block: 0.3rem;
 }
 
 .academic-activity li > p {
   margin: 0;
+  line-height: 1.55;
 }
 
 .academic-activity time {
@@ -176,7 +177,12 @@
 }
 
 .academic-archive {
-  margin-top: 1.1rem;
+  margin-top: 0.8rem;
+  padding-left: 1.5rem;
+}
+
+.academic-archive .academic-activity ul {
+  padding-left: 0;
 }
 
 .academic-archive summary {
@@ -220,7 +226,7 @@
   }
 
   .academic-activity li {
-    grid-template-columns: 7rem minmax(0, 1fr);
+    grid-template-columns: 5.5rem minmax(0, 1fr);
   }
 }
 
