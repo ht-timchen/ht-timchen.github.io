@@ -16,6 +16,7 @@ h1, h2, h3, p { margin: 0; }
 h1 { font-size: clamp(2rem, 8vw, 3.5rem); line-height: 1.2; margin-block: .3rem .65rem; }
 .kicker { color: #b1e5d9; font-size: .8rem; letter-spacing: .17em; font-weight: 700; }
 .subtitle { color: #e1edea; }
+.language { display: inline-flex; align-items: center; min-height: 44px; margin-top: .45rem; color: #b1e5d9; font-weight: 650; }
 nav { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .35rem; margin-block: .9rem 1.1rem; }
 a { color: var(--sea); text-underline-offset: .18em; }
 nav a, .map { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: .35rem .45rem; background: #e7f1eb; border-radius: .5rem; text-decoration: none; font-weight: 650; }
@@ -33,7 +34,7 @@ li + li { margin-top: .38rem; }
 .pending { background: #fff1d7; border-color: #e7d3ab; }
 footer { margin-top: 1.25rem; color: #465c5e; font-size: .88rem; }
 footer a { display: inline-flex; align-items: center; min-height: 44px; margin-right: .65rem; }
-@media print { header { background: white; color: #193339; padding: .5rem 1rem; } .kicker,.subtitle { color: #193339; } nav { display: none; } .panel { break-inside: avoid; } }
+@media print { header { background: white; color: #193339; padding: .5rem 1rem; } .kicker,.subtitle,.language { color: #193339; } nav { display: none; } .panel { break-inside: avoid; } }
 </style>
 </head>
 <body>
@@ -41,6 +42,7 @@ footer a { display: inline-flex; align-items: center; min-height: 44px; margin-r
 <p class="kicker">TOKYO / FAMILY TRIP</p>
 <h1>東京家庭旅行</h1>
 <p class="subtitle">2027 年 1 月 4–8 日 · 四晚五天</p>
+<a class="language" lang="en" hreflang="en" href="tokyo-family-itinerary-2027-en.html">English</a>
 </div></header>
 <main class="wrap">
 <section class="panel hotel" aria-labelledby="hotel">
