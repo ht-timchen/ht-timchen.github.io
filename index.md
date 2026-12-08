@@ -47,6 +47,7 @@ Before joining Adelaide, I had the honor of working with [Prof. Patrick Baudisch
   <h2 id="activities-heading">Recent activity</h2>
   <div class="academic-activity" markdown="1">
 
+- <time datetime="2026-12">Dec 2026</time> <span markdown="span">IMAGENDO secured $2.5M for EPiQ to improve endometriosis ultrasound with AI, and I lead human–AI interaction as a Chief Investigator.</span>
 - <time datetime="2026-10">Oct 2026</time> <span markdown="span">Min Ni's paper on AR surface contact perception received a [Best Paper Honorable Mention](https://www.ieeeismar.net/2026/awards/) at [ISMAR 2026](https://www.ieeeismar.net/2026/)!</span>
 - <time datetime="2026-09">Sep 2026</time> <span markdown="span">[Jie](https://www.linkedin.com/in/jie-yang-b42615235/)'s paper on density peak clustering was accepted to [NeurIPS 2026](https://neurips.cc/)!</span>
 - <time datetime="2026-09">Sep 2026</time> <span markdown="span">Hanwen's paper on 3D edge reconstruction was accepted to [AJCAI 2026](https://ajcai26.org/)!</span>
