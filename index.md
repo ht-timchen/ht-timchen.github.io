@@ -47,6 +47,7 @@ Before joining Adelaide, I had the honor of working with [Prof. Patrick Baudisch
   <h2 id="activities-heading">Recent activity</h2>
   <div class="academic-activity" markdown="1">
 
+- <time datetime="2026-12">Dec 2026</time> <span markdown="span">I am recruiting three fully funded PhD students (domestic and international): two on *SiteScope* and one on real-time AI for endometriosis ultrasound. [See the positions](/phd/).</span>
 - <time datetime="2026-12">Dec 2026</time> <span markdown="span">We secured A$560K from the ARC Linkage Program for *SiteScope: AR-Based Workflow Coordination for Residential Construction*, for which I am the lead Chief Investigator.</span>
 - <time datetime="2026-12">Dec 2026</time> <span markdown="span">IMAGENDO secured $2.5M for EPiQ to improve endometriosis ultrasound with AI, and I lead the human–AI interaction stream as Co-Chief Investigator.</span>
 - <time datetime="2026-10">Oct 2026</time> <span markdown="span">Min Ni's paper on AR surface contact perception received a [Best Paper Honorable Mention](https://www.ieeeismar.net/2026/awards/) at [ISMAR 2026](https://www.ieeeismar.net/2026/)!</span>
