@@ -195,7 +195,7 @@ css:
 <div class="pub-bento-card__thumb"><img src="/assets/img/2024_ISBI_IQA.png" width="250" alt="" loading="lazy" decoding="async" /></div>
 <div class="pub-bento-card__tags"><span class="paper-tag">AI</span><span class="paper-tag">Medical</span></div>
 </div>
-<div class="pub-bento-card__text" markdown="span">**Learning Subjective Image Quality Assessment for Transvaginal Ultrasound Scans from Multi-Annotator Labels**<br><br>Daniel Petashvili, Hu Wang, Alison Deslandes, Jodie Avery, George Condous, Gustavo Carneiro, Mary Hull, **Tim Chen**<br>*ISBI* 2024<br><a href="/assets/publications/2024_ISBI_TVUS.pdf" target="_blank">[paper]</a></div>
+<div class="pub-bento-card__text" markdown="span">**Learning Subjective Image Quality Assessment for Transvaginal Ultrasound Scans from Multi-Annotator Labels**<br><br>Daniel Petashvili, Hu Wang, Alison Deslandes, Jodie Avery, George Condous, Gustavo Carneiro, Louise Hull, **Tim Chen**<br>*ISBI* 2024<br><a href="/assets/publications/2024_ISBI_TVUS.pdf" target="_blank">[paper]</a></div>
 </div>
 </article>
 <article class="paper-row pub-bento-card" data-tags="BCI XR">
@@ -225,6 +225,15 @@ css:
 <div class="pub-bento-card__text" markdown="span">**An EEG-based Experiment on VR Sickness and Postural Instability While Walking in Virtual Environments**<br><br>Carlos A. Tirado Cortes, Chin-Teng Lin, Tien-Thong Nguyen Do, and **Tim Chen**<br>*IEEE VR* 2023<br><a href="/assets/publications/2023_VR_Sickness.pdf" target="_blank">[paper]</a>  <a href="https://youtu.be/c5vwmdgTReA" target="_blank">[youtube]</a></div>
 </div>
 </article>
+<article class="paper-row pub-bento-card" data-tags="BCI">
+<div class="pub-bento-card__inner">
+<div class="pub-bento-card__aside">
+<div class="pub-bento-card__thumb"><img src="/assets/img/2023_TCDS_Robot.jpg" width="250" alt="" loading="lazy" decoding="async" /></div>
+<div class="pub-bento-card__tags"><span class="paper-tag">BCI</span></div>
+</div>
+<div class="pub-bento-card__text" markdown="span">**Implicit Robot Control Using Error-Related Potential-Based Brain–Computer Interface**<br><br>Xiaofei Wang, **Tim Chen**, Yu-Kai Wang, and Chin-Teng Lin<br>*IEEE Trans. on Cognitive and Developmental Systems* 2023<br><a href="/assets/publications/2023_TCDS_Robot.pdf" target="_blank">[paper]</a></div>
+</div>
+</article>
 <article class="paper-row pub-bento-card" data-tags="AI Medical">
 <div class="pub-bento-card__inner">
 <div class="pub-bento-card__aside">
@@ -240,7 +249,7 @@ css:
 <div class="pub-bento-card__thumb"><img src="/assets/img/2022_JNE_Shared.jpg" width="250" alt="" loading="lazy" decoding="async" /></div>
 <div class="pub-bento-card__tags"><span class="paper-tag">BCI</span></div>
 </div>
-<div class="pub-bento-card__text" markdown="span">**Error-related potential-based shared autonomy via deep recurrent reinforcement learning**<br><br>Xiaofei Wang, **Tim Chen**, and Chin-Teng Lin<br>*Journal of Neural Engineering* 2022<br><a href="/assets/publications/2022_JNE_shared autonomy.pdf" target="_blank">[paper]</a></div>
+<div class="pub-bento-card__text" markdown="span">**Error-related potential-based shared autonomy via deep recurrent reinforcement learning**<br><br>Xiaofei Wang, **Tim Chen**, and Chin-Teng Lin<br>*Journal of Neural Engineering* 2022<br><a href="/assets/publications/2022_JNE_shared autonomy.pdf" target="_blank">[paper]</a>  <a href="https://youtu.be/AT_ZqKo1ScA" target="_blank">[youtube]</a></div>
 </div>
 </article>
 <article class="paper-row pub-bento-card" data-tags="XR">
