@@ -17,7 +17,8 @@ navbar-links:
   Home: "/"
   Publications: "/pubs/"
   Teaching: "/teaching/"
-  Students: "/students/"
+  People: "/students/"
+  Join us: "/join/"
   # Resources:
   #   - Beautiful Jekyll: "https://beautifuljekyll.com"
   #   - Learn markdown: "https://www.markdowntutorial.com/"

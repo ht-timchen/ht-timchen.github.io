@@ -53,7 +53,6 @@ Before joining Adelaide, I had the honor of working with [Prof. Patrick Baudisch
 - <time datetime="2026-10">Oct 2026</time> <span markdown="span">Min Ni's paper on AR surface contact perception received a [Best Paper Honorable Mention](https://www.ieeeismar.net/2026/awards/) at [ISMAR 2026](https://www.ieeeismar.net/2026/)!</span>
 - <time datetime="2026-09">Sep 2026</time> <span markdown="span">[Jie](https://www.linkedin.com/in/jie-yang-b42615235/)'s paper on density peak clustering was accepted to [NeurIPS 2026](https://neurips.cc/)!</span>
 - <time datetime="2026-09">Sep 2026</time> <span markdown="span">Hanwen's paper on 3D edge reconstruction was accepted to [AJCAI 2026](https://ajcai26.org/)!</span>
-- <time datetime="2026-09">Sep 2026</time> <span markdown="span">Two [HDR scholarships](https://adelaide.edu.au/research/research-degrees/research-projects/) are available, with EOIs open until 30 September: **SRTSR0128** Real-time AI-assisted anatomical segmentation to improve diagnostic workflow and specialist training in endometriosis ultrasound, and **SRTSR0056** Advancing Earlier and More Equitable Diagnosis of Endometriosis Across the Life Course.</span>
 - <time datetime="2026-09">Sep 2026</time> <span markdown="span">Added a [Fitts' Law Playground](https://ht-timchen.github.io/fitts-law-demo/).</span>
 
 </div>
@@ -79,7 +78,7 @@ Before joining Adelaide, I had the honor of working with [Prof. Patrick Baudisch
 - <time datetime="2025-02">Feb 2025</time> <span markdown="span">Dileepa's paper on contrastive learning for ordinal ranking got accepted to CVPR 2025</span>
 - <time datetime="2025-02">Feb 2025</time> <span markdown="span">Will serve on the jury committee for SIGGRAPH 2025 posters</span>
 - <time datetime="2025-01">Jan 2025</time> <span markdown="span">2 papers about learning and training in VR were accepted to CHI 2025</span>
-- <time datetime="2024-12">Dec 2024</time> <span markdown="span">The IMAGENDO team was awared an NHMRC idea project (10% success rate, ~$2M)!</span>
+- <time datetime="2024-12">Dec 2024</time> <span markdown="span">The IMAGENDO team was awarded an NHMRC idea project (10% success rate, ~$2M)!</span>
 
 </div>
   </details>
