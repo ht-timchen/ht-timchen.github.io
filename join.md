@@ -28,11 +28,9 @@ Thank you for your interest in joining the lab. Before you decide, I want you to
 
 ### How we work
 
-**Publications.** In this lab, I expect PhD students to complete at least three high-quality papers before they graduate, roughly one per year. Each must be a complete draft, but it does not have to be accepted or published. Together the papers must tell a coherent story, because that story becomes your thesis.
+**Publications.** In this lab, I expect PhD students to complete at least three high-quality papers before they graduate, roughly one per year (one for MPhil). Each must be a complete draft, but it does not have to be accepted or published. Together the papers must tell a coherent story, because that story becomes your thesis.
 
-I expect MPhil students to finish one complete paper draft, and Honours students to finish a thesis project. These are lab expectations; the university sets the formal requirements for your degree.
-
-Conference rankings are not the same as research quality, and work at an unranked venue is not automatically weaker. You and your supervisory panel will decide together what counts as high quality for your research.
+Conference rankings are not the same as research quality. A paper at a top-tier conference is not automatically strong, and a paper at an unranked venue is not automatically weak. What matters is that you and your supervisory panel find the work interesting and are satisfied with it.
 
 **Time in the office.** I encourage you to be in the office from 10 am to 5 pm, at least four days a week, and to leave no later than 5 pm.
 
@@ -42,11 +40,13 @@ If this does not suit you, for example because of part-time study, caring respon
 
 ### What you can expect from me
 
-**My time.** You and I will meet one to one, face to face, for 30 minutes to an hour every week.
+**My time.** You and I will meet one to one, face to face, for 30 minutes to an hour every week. You will receive transparent and candid comments on your work.
 
 **Equipment.** You will have access to the lab's machine learning servers and extended reality equipment.
 
 **The lab's past work.** Where confidentiality allows, you will have access to our previous papers, ethics documents and funding proposals, so you can learn from them and won't have to start from a blank page.
+
+**Scholarship.** Every PhD student in the lab will be funded by a scholarship from my project funding, public funding agencies or the university. I do not consider self-funded PhD students.
 
 **Funding for your research.** Where funding allows, I will do my best to support your international conference travel and journal publication fees.
 
